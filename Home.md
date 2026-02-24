@@ -1,1 +1,1 @@
-Welcome to the Information-Gain wiki!
+1. [Entropy]()
