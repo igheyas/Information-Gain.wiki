@@ -5,3 +5,5 @@
 3. [Information Gain](https://github.com/igheyas/Information-Gain/wiki/Information-Gain)
 
 4. [Cross Entropy and KL Divergence](https://github.com/igheyas/Information-Gain/wiki/Cross-Entropy-and-KL-Divergence)
+
+5. [Gini Impurity]() 
